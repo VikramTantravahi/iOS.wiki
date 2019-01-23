@@ -1,3 +1,5 @@
+**UIVIEW/UILABEL**
+
 `outputLabel.text = " \(name) \(phone) "`
 **_Error: Value of type 'UIView?' has no member 'text'_**
 
